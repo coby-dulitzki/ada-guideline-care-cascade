@@ -1,0 +1,18 @@
+# R
+.Rhistory
+.Rdata
+.RData
+.Rproj.user
+*.Rproj
+
+# Data files (too large for GitHub; see data/README.md for download instructions)
+data/*.xpt
+data/*.XPT
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*~
+*.swp
