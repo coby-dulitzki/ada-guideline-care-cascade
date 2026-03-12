@@ -1,4 +1,4 @@
-# ADA Guideline Concordance Care Cascade
+# ADA Guideline Concordance Analysis
 
 ![2025 ADA Guidelines Applied to 2017-2018 Practice](figures/sankey_2025_guidelines.png)
 
